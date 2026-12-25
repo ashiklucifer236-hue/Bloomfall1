@@ -1,0 +1,42 @@
+{
+  "frameWidth": 440,
+  "frameHeight": 400,
+  "columns": 5,
+  "keys": {
+    "idle": 0,
+    "wind": 4,
+    "cast": 8,
+    "skill": 12,
+    "recover": 16
+  },
+  "animations": {
+    "wind": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "cast": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "skill": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "recover": [
+      12,
+      13,
+      14,
+      15,
+      16
+    ]
+  }
+}
